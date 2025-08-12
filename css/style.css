@@ -1,0 +1,224 @@
+/* Global Styles */
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  background-color: #ffe6e6; /* Soft pink background */
+  color: #333;
+}
+h1, h2, h3 {
+  margin: 0.5em 0;
+}
+a {
+  text-decoration: none;
+  color: #d95d78; /* Pinkish link color */
+}
+a:hover {
+  color: #ff80aa;
+}
+nav {
+  background-color: white;
+  padding: 0.5em 1em;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+}
+.nav-list {
+  list-style: none;
+  display: flex;
+  gap: 1em;
+  padding: 0;
+  margin: 0;
+  align-items: center;
+}
+.nav-list li a {
+  font-weight: bold;
+  padding: 0.3em 0.6em;
+  border-radius: 5px;
+}
+.nav-list li a:hover, .nav-list li a.active {
+  background-color: #ffd3e0; /* Light pink highlight */
+}
+
+/* Hero Section */
+.hero {
+  text-align: center;
+  padding: 2em 1em;
+  background-color: white;
+  border-bottom: 8px dashed rgba(217,93,120,0.06);
+}
+.hero h1 {
+  font-size: 2.5em;
+}
+.pink-text {
+  color: #d95d78;
+}
+.subheading {
+  font-size: 1.2em;
+  margin-top: 0.5em;
+}
+
+/* Carousel Section (Home) */
+.carousel-section {
+  text-align: center;
+  padding: 2em 1em;
+}
+.carousel {
+  margin-top: 1em;
+  font-size: 1.5em;
+  font-weight: bold;
+  color: #d95d78;
+  min-height: 1.5em;
+  transition: opacity 0.4s ease;
+}
+
+/* Compliments Grid */
+.compliments-section {
+  padding: 2em 1em;
+}
+.compliments-section h2 {
+  text-align: center;
+}
+.compliment-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1em;
+  margin-top: 1em;
+}
+.compliment-card {
+  background-color: white;
+  border-radius: 10px;
+  padding: 1em;
+  flex: 1 1 200px;
+  max-width: 250px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.06);
+  text-align: center;
+  position: relative;
+}
+.compliment-card::after {
+  content: "🐾";
+  position: absolute;
+  right: 8px;
+  bottom: 8px;
+  opacity: 0.12;
+  font-size: 24px;
+}
+.compliment-card h3 {
+  color: #d95d78;
+}
+
+/* Motivation Section */
+.motivation-section {
+  text-align: center;
+  padding: 2em 1em;
+}
+.quote-container {
+  margin-top: 1em;
+}
+.quote-text {
+  font-size: 1.3em;
+  font-style: italic;
+}
+.meow-button {
+  margin-top: 1em;
+  padding: 0.5em 1em;
+  font-size: 1em;
+  cursor: pointer;
+  background-color: #ff80aa;
+  border: none;
+  color: white;
+  border-radius: 5px;
+}
+.meow-button:hover {
+  background-color: #d95d78;
+}
+
+/* Gallery Section */
+.gallery-section {
+  padding: 2em 1em;
+}
+.gallery-section h2 {
+  text-align: center;
+}
+.gallery-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1em;
+  margin-top: 1em;
+}
+.gallery-item {
+  background-color: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.06);
+  max-width: 300px;
+  text-align: center;
+  position: relative;
+}
+.gallery-item img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.gallery-item figcaption {
+  padding: 0.5em;
+  color: #555;
+}
+.gallery-item::before {
+  content: "🐾";
+  position: absolute;
+  left: 8px;
+  top: 8px;
+  opacity: 0.12;
+  font-size: 28px;
+}
+
+/* Fun/Easter Egg Section */
+.fun-section {
+  text-align: center;
+  padding: 2em 1em;
+}
+.float-cat {
+  font-size: 80px;
+  display: inline-block;
+  margin-top: 1em;
+  animation: float 3s ease-in-out infinite;
+}
+@keyframes float {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-20px); }
+  100% { transform: translateY(0); }
+}
+.compliment-text {
+  margin-top: 1em;
+  font-size: 1.2em;
+  color: #d95d78;
+}
+
+/* Footer */
+footer {
+  background-color: white;
+  text-align: center;
+  padding: 1em 0;
+  position: relative;
+  margin-top: 2em;
+}
+footer p {
+  margin: 0;
+  font-size: 0.95em;
+  color: #555;
+}
+footer span {
+  cursor: pointer;
+  margin-left: 0.5em;
+  font-size: 1.1em;
+}
+footer span:hover {
+  color: #ff80aa;
+}
+
+/* Responsive tweaks */
+@media (max-width: 600px) {
+  .nav-list { flex-wrap: wrap; gap: .5em; }
+  .hero h1 { font-size: 1.6em; }
+  .float-cat { font-size: 56px; }
+}
